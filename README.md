@@ -1,6 +1,7 @@
 # Unit Testing Assignment — Parking Slot Booking System
 
-\<p align="center">   \<b>Software Testing & Quality Assurance (STQA)\</b>\<br>   Unit Testing, Defect Detection & Mutation Testing \</p>
+Software Testing & Quality Assurance 
+Unit Testing, Defect Detection & Mutation Testing
 
 ---
 
